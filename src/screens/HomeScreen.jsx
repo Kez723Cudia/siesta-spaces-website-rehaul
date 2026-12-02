@@ -1,8 +1,16 @@
+import AmenitiesSection from '../components/AmenitiesSection'
+import TeamSection from '../components/TeamSection'
+import TestimonialsSection from '../components/TestimonialsSection'
+import CallToAction from '../components/CallToAction'
+
 function HomeScreen() {
   return (
-    <div className='container py-5'>
-      <h1>Home</h1>
-    </div>
+    <>
+      <AmenitiesSection />
+      <TeamSection />
+      <TestimonialsSection />
+      <CallToAction />
+    </>
   )
 }
 
