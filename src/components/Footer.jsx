@@ -4,7 +4,7 @@ import socialLinks from '../data/socialLinks'
 
 function Footer() {
   return (
-    <footer className='bg-dark text-light py-5 mt-5'>
+    <footer className='bg-dark text-light py-5'>
       <div className='container'>
         <div className='row g-4'>
           <div className='col-12 col-md-4'>
