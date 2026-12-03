@@ -136,3 +136,10 @@ h6,
   width: 2rem;
   height: 2rem;
 }
+.toc-sticky {
+  top: 6rem;
+}
+
+.policy-section {
+  scroll-margin-top: 6rem;
+}
