@@ -39,9 +39,21 @@ function Footer() {
           </div>
         </div>
         <hr />
+        <p className='small mb-1'>
+          Student rehaul of the Siesta Spaces website. This project contains dummmy data.
+        </p>
         <p className='small mb-0'>
-          Student rehaul of the Siesta Spaces website. All people, contact details, prices, and
-          reviews are dummy data.
+          © {new Date().getFullYear()} Student project, not affiliated with Siesta Spaces. Photos
+          are free stock images, credited in the{' '}
+          <a
+            className='link-light'
+            href='https://github.com/Kez723Cudia/siesta-spaces-website-rehaul#photo-credits'
+            target='_blank'
+            rel='noreferrer'
+          >
+            README
+          </a>
+          .
         </p>
       </div>
     </footer>
