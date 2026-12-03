@@ -136,3 +136,14 @@ h6,
   width: 2rem;
   height: 2rem;
 }
+
+.gallery-main {
+  height: 24rem;
+  object-fit: cover;
+}
+
+.gallery-thumb {
+  height: 11.5rem;
+  object-fit: cover;
+  min-width: 0;
+}
