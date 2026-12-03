@@ -5,7 +5,7 @@ const locations =
     slug: 'boracay',
     name: 'Siesta Spaces Boracay',
     tagline: 'Station 2, Boracay',
-    address: 'Dummy Mall, Station 2, Boracay',
+    address: 'MalterWart, Station 2, Boracay',
     phone: '0900 000 0001',
     email: 'boracay@example.com',
     description:
@@ -21,19 +21,19 @@ const locations =
     ],
     cardImageUrl: '/images/location-boracay.jpg',
     galleryImages: [
-      '/images/boracay-gallery-1.jpg',
-      '/images/boracay-gallery-2.jpg',
-      '/images/boracay-gallery-3.jpg',
-      '/images/boracay-gallery-4.jpg',
+      '/images/location-boracay.jpg',
+      '/images/room-standard-boracay.jpg',
+      '/images/room-family-boracay.jpg',
     ],
     mapLink: 'https://www.google.com/maps/search/?api=1&query=Boracay+Station+2',
   },
+
   {
     id: 2,
     slug: 'manila',
     name: 'Siesta Spaces Manila',
     tagline: 'San Miguel, Manila',
-    address: 'Dummy Street, San Miguel, Manila',
+    address: 'Wall Street, San Miguel, Manila',
     phone: '0900 000 0002',
     email: 'manila@example.com',
     description:
@@ -47,10 +47,9 @@ const locations =
     ],
     cardImageUrl: '/images/location-manila.jpg',
     galleryImages: [
-      '/images/manila-gallery-1.jpg',
-      '/images/manila-gallery-2.jpg',
-      '/images/manila-gallery-3.jpg',
-      '/images/manila-gallery-4.jpg',
+      '/images/location-manila.jpg',
+      '/images/room-standard-manila.jpg',
+      '/images/room-family-manila.jpg',
     ],
     mapLink: 'https://www.google.com/maps/search/?api=1&query=San+Miguel+Manila',
   },
