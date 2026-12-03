@@ -143,3 +143,19 @@ h6,
 .policy-section {
   scroll-margin-top: 6rem;
 }
+
+.booking-room-image {
+  object-fit: cover;
+  min-height: 12rem;
+}
+
+@media (min-width: 992px) {
+  .booking-summary {
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+.booking-summary {
+  scroll-margin-top: 6rem;
+}
