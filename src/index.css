@@ -146,4 +146,26 @@ h6,
   height: 11.5rem;
   object-fit: cover;
   min-width: 0;
+.toc-sticky {
+  top: 6rem;
+}
+
+.policy-section {
+  scroll-margin-top: 6rem;
+}
+
+.booking-room-image {
+  object-fit: cover;
+  min-height: 12rem;
+}
+
+@media (min-width: 992px) {
+  .booking-summary {
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+.booking-summary {
+  scroll-margin-top: 6rem;
 }

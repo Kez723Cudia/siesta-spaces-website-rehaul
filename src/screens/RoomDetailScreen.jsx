@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router'
 import rooms from '../data/rooms'
 import amenities from '../data/amenities'
 import Amenity from '../components/Amenity'
+import ShowRatesCard from '../components/ShowRatesCard'
 import NotFoundScreen from './NotFoundScreen'
 
 function RoomDetailScreen() {
@@ -14,7 +15,7 @@ function RoomDetailScreen() {
 
   return (
     <div className='container py-5'>
-      <Link className='link-secondary' to='/#rooms'>
+      <Link to='/book-a-room' className='btn btn-outline-primary mb-4'>
         ← Back to rooms
       </Link>
       <div className='row g-5 mt-1'>
@@ -28,18 +29,8 @@ function RoomDetailScreen() {
         <div className='col-12 col-lg-5'>
           <span className='badge text-bg-secondary mb-2'>{room.locationName}</span>
           <h1 className='display-5'>{room.name}</h1>
-          <p className='lead'>{room.description}</p>
-          <ul className='list-unstyled text-body-secondary'>
-            <li>Up to {room.maxAdults} adults</li>
-            {room.availabilityNote && <li>{room.availabilityNote}</li>}
-          </ul>
-          <p className='h3'>
-            {room.currency} {room.pricePerNight.toLocaleString()}
-            <span className='fs-6 text-body-secondary'> / night</span>
-          </p>
-          <Link className='btn btn-primary btn-lg mt-2' to='/book-a-room'>
-            Check availability
-          </Link>
+          <p className='lead mb-4'>{room.description}</p>
+          <ShowRatesCard room={room} />
         </div>
       </div>
       <h2 className='h4 mt-5 mb-3'>What is in the room</h2>
