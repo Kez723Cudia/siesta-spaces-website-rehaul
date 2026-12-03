@@ -5,6 +5,7 @@ import BookRoomScreen from './screens/BookRoomScreen'
 import LocationScreen from './screens/LocationScreen'
 import PolicyScreen from './screens/PolicyScreen'
 import NotFoundScreen from './screens/NotFoundScreen'
+import RoomDetailScreen from './screens/RoomDetailScreen'
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           path='/terms-and-conditions'
           element={<PolicyScreen slug='terms-and-conditions' />}
         />
+        <Route path='/rooms/:roomId' element={<RoomDetailScreen />} />
         <Route path='*' element={<NotFoundScreen />} />
       </Route>
     </Routes>
