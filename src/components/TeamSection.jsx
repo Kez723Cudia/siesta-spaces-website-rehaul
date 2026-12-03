@@ -4,7 +4,7 @@ import teamMembers from '../data/teamMembers'
 
 function TeamSection() {
   return (
-    <section className='py-5 bg-body-tertiary'>
+    <section className='py-5'>
       <div className='container'>
         <SectionTitle
           title='Meet the team'

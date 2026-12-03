@@ -4,7 +4,7 @@ import testimonials from '../data/testimonials'
 
 function TestimonialsSection() {
   return (
-    <section className='py-5'>
+    <section className='py-5 bg-body-tertiary'>
       <div className='container'>
         <SectionTitle title='What guests say' subtitle='Sample reviews (dummy data).' />
         <div className='row g-4'>
